@@ -1,0 +1,14 @@
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #02040F;
+    
+}
+
+.container {
+    padding: 30px;
+    margin: 0 auto;
+    font-family: 'Inter', sans-serif;
+    max-width: 1200px;
+}

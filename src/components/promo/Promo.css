@@ -1,0 +1,29 @@
+.promo {
+    margin: 100px 0;
+    display: flex;
+}
+
+.title {
+    font-size: 60px;
+    color: white;
+    margin: 0;
+    font-weight: 300;
+}
+
+.subtitle {
+    font-size: 40px;
+    color: #7C52D3;
+    margin: 0;
+    font-weight: 300;
+}
+
+.text {
+    margin-top: 50px;
+    font-size: 18px;
+    color: rgb(195, 195, 195);
+    font-weight: 400;
+}
+
+.img {
+    max-width: 600px;
+}
