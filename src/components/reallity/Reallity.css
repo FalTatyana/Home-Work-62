@@ -1,0 +1,106 @@
+.reallityWrapper {
+  margin: 0 auto;
+  max-width: 1100px;
+}
+
+.reallityTitle {
+  color: white;
+  font-size: 35px;
+  font-weight: 300;
+  margin: 30px 0 0 0;
+}
+
+.reallitySubtitle {
+  color: rgb(149, 149, 149);
+  font-size: 18px;
+}
+
+.myths {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+span {
+    color: white;
+}
+
+.mythCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #11141b;
+  color: rgb(149, 149, 149);
+  width: 650px;
+  font-weight: 300;
+  font-size: 15px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  border: 2px solid #1a1d22;
+  line-height: 1.5;
+}
+
+.mythCard:last-child {
+    margin: 0;
+}
+
+.mythsText {
+  width: 250px;
+}
+
+.iconReallity {
+  font-size: 25px;
+}
+
+.bi-question-square {
+    color: #7C52D3;
+}
+
+.bi-check-circle {
+    color: #66dab4;
+}
+
+.bi-arrow-right {
+    color: white;
+}
+
+.innerWrapper {
+    display: flex;
+    justify-content: space-between;
+}
+
+.reallityFact {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    max-width: 250px;
+    background-color: #11141B;
+    border-radius: 15px;
+    padding: 20px;
+    margin-left: 20px;
+}
+
+.factTitle {
+    color: white;
+    font-size: 25px;
+    font-weight: 300;
+    margin: 10px 0;
+}
+
+.factText {
+    color: rgb(149, 149, 149);
+}
+
+.mythText {
+    color: rgb(149, 149, 149);
+    font-size: 15px;
+    width: 250px;
+}
+
+.factImg {
+    max-width: 200px;
+}
+
+.factText {
+    color: rgb(149, 149, 149);
+}
